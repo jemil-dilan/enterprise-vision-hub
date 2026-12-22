@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 
-const PHONE = "237698737950";
+const PHONE = "237650001196";
 
 const WhatsAppIcon = ({ size = 28, className }: { size?: number; className?: string }) => (
   <svg

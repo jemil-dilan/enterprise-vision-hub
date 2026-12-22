@@ -11,4 +11,4 @@
 - [Shipchandler](/shipchandler): Service dédié d'avitaillement des navires au port de Douala.
 - [Équipe](/equipe): Fondateur et experts de D&C Agro à Douala.
 - [FAQ](/faq): Livraison, paiement (MTN MoMo, Orange Money), support client.
-- [Contact](/contact): Douala (Akwa), devis sous 24h, WhatsApp +237 698 737 950.
+- [Contact](/contact): Douala (Akwa), devis sous 24h, WhatsApp +237 650 00 11 96.

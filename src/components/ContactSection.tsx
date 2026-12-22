@@ -33,14 +33,14 @@ const ContactSection = () => {
                 <div className="w-10 h-10 rounded-md gradient-primary flex items-center justify-center shrink-0"><Mail size={18} className="text-primary-foreground" /></div>
                 <div>
                   <p className="text-sm text-muted-foreground">{t(c.email, lang)}</p>
-                  <p className="text-foreground font-medium">contact@dc-agro.com</p>
+                  <p className="text-foreground font-medium">secretariat@dc-agro.com</p>
                 </div>
               </div>
               <div className="flex items-center gap-4">
                 <div className="w-10 h-10 rounded-md gradient-primary flex items-center justify-center shrink-0"><Phone size={18} className="text-primary-foreground" /></div>
                 <div>
                   <p className="text-sm text-muted-foreground">{t(c.phone, lang)}</p>
-                  <p className="text-foreground font-medium">+237 698 737 950</p>
+                  <p className="text-foreground font-medium">+237 650 00 11 96</p>
                 </div>
               </div>
               <div className="flex items-center gap-4">

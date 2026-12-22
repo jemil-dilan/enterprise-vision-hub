@@ -13,7 +13,7 @@ const Contact = () => {
     name: "D&C Agro",
     image: "https://dnc-agro.lovable.app/og-image.jpg",
     url: "https://dnc-agro.lovable.app/contact",
-    telephone: "+237698737950",
+    telephone: "+237650001196",
     priceRange: "$$",
     address: {
       "@type": "PostalAddress",
@@ -33,8 +33,8 @@ const Contact = () => {
       <SEO
         title={lang === "fr" ? "Contact D&C Agro Douala | Devis Shipchandler sous 24h" : "Contact D&C Agro Douala | Shipchandler Quote within 24h"}
         description={lang === "fr"
-          ? "Contactez D&C Agro à Douala (Akwa) : devis shipchandler, agro-industriel ou logistique au Cameroun. Réponse sous 24h, WhatsApp +237 698 737 950."
-          : "Contact D&C Agro in Douala (Akwa): shipchandler, agro-industrial or logistics quote in Cameroon. Reply within 24h, WhatsApp +237 698 737 950."}
+          ? "Contactez D&C Agro à Douala (Akwa) : devis shipchandler, agro-industriel ou logistique au Cameroun. Réponse sous 24h, WhatsApp +237 650 00 11 96."
+          : "Contact D&C Agro in Douala (Akwa): shipchandler, agro-industrial or logistics quote in Cameroon. Reply within 24h, WhatsApp +237 650 00 11 96."}
         canonical="/contact"
         keywords={lang === "fr"
           ? "contact D&C Agro Douala, devis shipchandler Cameroun, devis agro-industriel, contact entreprise Douala Akwa, WhatsApp shipchandler"

@@ -162,6 +162,7 @@ export const translations = {
     email: { fr: "Email", en: "Email" },
     phone: { fr: "Téléphone", en: "Phone" },
     address: { fr: "Adresse", en: "Address" },
+    followUs: { fr: "Suivez-nous", en: "Follow us" },
     fullName: { fr: "Nom complet", en: "Full name" },
     namePlaceholder: { fr: "Votre nom", en: "Your name" },
     message: { fr: "Message", en: "Message" },

@@ -3,6 +3,7 @@ import { Mail, Phone, MapPin } from "lucide-react";
 import { useState } from "react";
 import { useLanguage, t } from "@/context/LanguageContext";
 import { translations } from "@/i18n/translations";
+import SocialLinks from "@/components/SocialLinks";
 
 const ContactSection = () => {
   const [submitted, setSubmitted] = useState(false);
@@ -32,7 +33,7 @@ const ContactSection = () => {
                 <div className="w-10 h-10 rounded-md gradient-primary flex items-center justify-center shrink-0"><Mail size={18} className="text-primary-foreground" /></div>
                 <div>
                   <p className="text-sm text-muted-foreground">{t(c.email, lang)}</p>
-                  <p className="text-foreground font-medium">contact@dc-enterprise.com</p>
+                  <p className="text-foreground font-medium">contact@dc-agro.com</p>
                 </div>
               </div>
               <div className="flex items-center gap-4">
@@ -46,9 +47,13 @@ const ContactSection = () => {
                 <div className="w-10 h-10 rounded-md gradient-primary flex items-center justify-center shrink-0"><MapPin size={18} className="text-primary-foreground" /></div>
                 <div>
                   <p className="text-sm text-muted-foreground">{t(c.address, lang)}</p>
-                  <p className="text-foreground font-medium">Douala, Akwa — MTN Commercial, face Restaurant « La petite villagoeis »</p>
+                  <p className="text-foreground font-medium">Douala, Akwa — MTN Commercial, face Restaurant « La petite villageoise »</p>
                 </div>
               </div>
+            </div>
+            <div>
+              <p className="text-sm text-muted-foreground mb-3">{t(c.followUs, lang)}</p>
+              <SocialLinks />
             </div>
           </motion.div>
 

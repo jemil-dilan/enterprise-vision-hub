@@ -22,7 +22,11 @@ const Contact = () => {
       addressCountry: "CM",
     },
     areaServed: "CM",
-    sameAs: [],
+    sameAs: [
+      "https://www.instagram.com/d_c_agro/",
+      "https://x.com/d_c_agro",
+      "https://www.linkedin.com/company/d-c-agro/",
+    ],
   };
   return (
     <div className="min-h-screen bg-background">

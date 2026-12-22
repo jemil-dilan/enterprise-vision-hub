@@ -2,6 +2,7 @@ import { Link } from "react-router-dom";
 import logo from "@/assets/logo.png";
 import { useLanguage, t } from "@/context/LanguageContext";
 import { translations } from "@/i18n/translations";
+import SocialLinks from "@/components/SocialLinks";
 
 const Footer = () => {
   const { lang } = useLanguage();
@@ -20,6 +21,9 @@ const Footer = () => {
             </div>
             <p className="leading-relaxed">{t(f.desc, lang)}</p>
             <p className="mt-2 italic text-background/50 text-xs">{t(f.motto, lang)}</p>
+            <div className="mt-4">
+              <SocialLinks variant="footer" />
+            </div>
           </div>
           <div>
             <h4 className="font-heading font-semibold text-background mb-3">{t(f.servicesTitle, lang)}</h4>
